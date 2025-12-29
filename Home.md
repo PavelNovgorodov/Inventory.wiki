@@ -1,1 +1,1 @@
-Welcome to the Inventory wiki!
+PowerShell командлет сбора инвентаризационной информации Strat-Inventory.psm1
